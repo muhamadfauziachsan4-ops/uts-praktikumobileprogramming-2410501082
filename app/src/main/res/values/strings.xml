@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">UTS_MobProg_Fauzi</string>
+    <string name="food_page_title">Makanan Favorit Saya</string>
+    <string name="food_image_description">Foto makanan favorit</string>
+    <string name="favorite_food_name">Nasi Padang</string>
+    <string name="favorite_food_description">Nasi Padang adalah hidangan khas Minangkabau dari Sumatera Barat yang terkenal dengan cita rasa kaya rempah dan beragam lauk. Biasanya disajikan dengan nasi putih dan pilihan lauk seperti rendang, ayam pop, gulai, serta sambal pedas, menjadikannya salah satu kuliner Indonesia yang populer dan menggugah selera.</string>
+    <string name="food_name_detail">Nama makanan: Nasi Padang</string>
+    <string name="food_origin_detail">Asal makanan: Sumatera Barat</string>
+    <string name="food_price_detail">Harga makanan: sekitar Rp15.000 - Rp50.000</string>
+    <string name="profile_image_description">Foto saya</string>
+    <string name="destination_button_text">Tujuan Destinasi Wisata Impian</string>
+    <string name="destination_page_title">Destinasi Wisata Impian</string>
+    <string name="jungfraujoch_image_description">Foto Pantai Nusa Penida</string>
+    <string name="destination_name">Pantai Nusa Penida</string>
+    <string name="destination_description">Destinasi wisata impian saya adalah Pantai Nusa Penida di Bali. Pantai ini terkenal dengan tebing berbentuk seperti kepala dinosaurus T-Rex, pasir putih yang indah, serta air laut berwarna biru jernih. Banyak orang menjadikan tempat ini sebagai wisata impian karena pemandangannya sangat eksotis, cocok untuk fotografi, menikmati panorama laut, serta merasakan suasana alam yang masih sangat alami.</string>
+    <string name="destination_name_detail">Nama: Pantai Nusa Penida</string>
+    <string name="destination_location_detail">Letak: Bali</string>
+    <string name="destination_unique_detail">Keunikan: Pantai ini terkenal dengan tebing berbentuk seperti kepala dinosaurus T-Rex, pasir putih yang indah, serta air laut berwarna biru jernih.</string>
+    <string name="back_button_text">Kembali</string>
+</resources>
